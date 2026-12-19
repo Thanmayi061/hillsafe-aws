@@ -1,0 +1,12 @@
+.build/
+
+.tmp_*.json
+frontend/.env
+scripts/
+
+dist/
+payload.json
+submit_out.json
+
+node_modules/
+frontend/node_modules/
